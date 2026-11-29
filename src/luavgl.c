@@ -1,3 +1,5 @@
+#include <stdlib.h>
+
 #include "luavgl.h"
 #include "private.h"
 
